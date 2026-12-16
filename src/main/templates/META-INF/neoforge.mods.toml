@@ -6,6 +6,7 @@ license="${mod_license}"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
+authors="asutoroko"
 description='''
 Choose local fonts for Minecraft's menus, chat and tooltips.
 Drop TTF or OTF files into the instance's fonts folder and press F8 to customize them.

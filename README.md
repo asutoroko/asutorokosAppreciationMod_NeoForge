@@ -1,6 +1,6 @@
 # Appreciation
 
-**Minecraft Java 版 1.21.1 · NeoForge 21.1.x · 仅客户端**
+**Minecraft Java 版 1.21.1 · NeoForge 21.1.x · 仅客户端** · 作者 [asutoroko](https://github.com/asutoroko)
 
 Appreciation 是一款让你用本地字体替换 Minecraft 默认字体的客户端模组。把字体文件放进游戏目录下的 `fonts/` 文件夹，就能在游戏里预览和切换菜单、聊天消息、物品提示等处的字体，无需制作资源包或重启游戏。
 
