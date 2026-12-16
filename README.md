@@ -1,3 +1,7 @@
+# Appreciation
+
+Appreciation is licensed under the [MIT License](LICENSE).
+The NeoForge MDK template retains its [original license](TEMPLATE_LICENSE.txt).
 
 Installation information
 =======

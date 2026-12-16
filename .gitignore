@@ -29,12 +29,30 @@ bin/
 ### VS Code ###
 .vscode/
 
-### Mac OS ###
+### Operating system files ###
 .DS_Store
+Thumbs.db
+Desktop.ini
 
 ### Minecraft Modding ###
 run/
 !**/src/**/run/
+/run-data/
+/runs/
+/.minecraft/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
+
+### Local Appreciation fonts and settings ###
+/fonts/
+/config/appreciation-client.json
+/config/appreciation-*.tmp
+
+### Game logs and JVM diagnostics ###
+/logs/
+/crash-reports/
+/screenshots/
+/hs_err_pid*.log
+/replay_pid*.log
+/*.hprof
